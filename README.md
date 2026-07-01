@@ -62,8 +62,7 @@ Pizza-Sales-SQL-Project/
 │
 ├── Dataset/
 ├── SQL Queries/
-├── Results/
-├── Images/
+├── Results
 └── README.md
 ```
 
